@@ -6,7 +6,7 @@
  * O config.inc.php não é versionado (contém credenciais).
  */
 
-define("VERSION", "1.2"); // usado para cache-busting dos assets
+define("VERSION", "1.3"); // usado para cache-busting dos assets
 
 // Google reCAPTCHA v2 invisível (https://www.google.com/recaptcha/admin)
 define("CAPTCHA_SITE_KEY", "");
@@ -24,7 +24,7 @@ define("SMTP_PORT", 587);  // STARTTLS
 // Dados exibidos no site (campos vazios não aparecem na página)
 define("NAME", "CalBastos");
 define("TITLE", "CalBastos Calcário - Calcário dolomítico PRNT 110 em Taguatinga - TO");
-define("DESCRIPTION", "Calcário dolomítico com garantia de PRNT 110, controle granulométrico e logística encurtada a partir de Taguatinga - TO. Menos toneladas por hectare, menos frete até a fazenda.");
+define("DESCRIPTION", "Calcário dolomítico PRNT 110 para a correção do solo, extraído e carregado em Taguatinga - TO, perto dos polos produtores.");
 define("LEGAL_NAME", "Empresa Tocantinense de Mineração Ltda.");
 define("CNPJ", "58.361.028/0001-34");
 define("CITY", "Taguatinga - TO");

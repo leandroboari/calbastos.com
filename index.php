@@ -73,14 +73,13 @@ $specs = [
 <header class="header" id="topo">
 	<div class="container header-inner">
 		<a href="#topo" class="header-logo" aria-label="<?=e(NAME)?> - início">
-			<img src="./assets/img/logo-horizontal.svg" alt="<?=e(NAME)?> Calcário" width="204" height="40">
+			<img src="./assets/img/logo-horizontal-negativa.svg" alt="<?=e(NAME)?> Calcário" width="204" height="40">
 		</a>
 		<nav class="nav" id="nav" aria-label="Navegação principal">
-			<a href="#calagem">Calagem</a>
+			<a href="#qualidade">Qualidade</a>
 			<a href="#garantia">Garantia de teor</a>
-			<a href="#logistica">Logística</a>
 			<a href="#empresa">A empresa</a>
-			<a href="#contato" class="button button-primary nav-cta">Solicitar cotação</a>
+			<a href="#contato" class="button button-lavoura nav-cta">Solicitar cotação</a>
 		</nav>
 		<button class="menu-button" type="button" aria-expanded="false" aria-controls="nav">
 			<span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
@@ -91,120 +90,7 @@ $specs = [
 
 <main id="conteudo">
 
-	<section class="hero topo-light">
-		<div class="container hero-inner">
-			<div class="hero-text reveal">
-				<p class="label">Calcário dolomítico · <?=e($cityLabel)?></p>
-				<h1>Menos toneladas por hectare. <span>Menos frete até a fazenda.</span></h1>
-				<p class="lead">Calcário dolomítico com garantia de teor, controle granulométrico e logística encurtada a partir do Tocantins.</p>
-				<div class="hero-actions">
-					<a href="#contato" class="button button-primary">Solicitar laudo e cotação</a>
-					<a href="#calagem" class="button button-ghost">Ver a conta da calagem</a>
-				</div>
-				<p class="hero-group">Uma empresa do <strong>Grupo HBastos</strong></p>
-			</div>
-			<figure class="hero-media reveal">
-				<picture>
-					<source srcset="./assets/img/hero-paisagem.webp" type="image/webp">
-					<img src="./assets/img/hero-paisagem.jpg" alt="Vista aérea de uma jazida de calcário em bancadas ao lado de lavouras" width="1343" height="1400" fetchpriority="high">
-				</picture>
-				<figcaption class="hero-badge">
-					<span class="hero-badge-value"><?=e($specs["PRNT"])?></span>
-					<span><strong>PRNT garantido</strong>em cada lote carregado</span>
-				</figcaption>
-			</figure>
-		</div>
-		<div class="container">
-			<ul class="stats reveal">
-				<li><strong><?=e($specs["PRNT"])?></strong><span>de PRNT, com análise laboratorial por lote</span></li>
-				<li><strong>−27%</strong><span>de volume por hectare em relação a um PRNT 80</span></li>
-				<li><strong><?=e($cityLabel)?></strong><span>unidade de carregamento perto dos polos produtores</span></li>
-			</ul>
-		</div>
-	</section>
-
-	<section class="section calagem" id="calagem">
-		<div class="container calagem-inner">
-			<div class="calagem-text reveal">
-				<p class="label">A conta real da calagem</p>
-				<h2>PRNT 80 <span>vs.</span> PRNT 110</h2>
-				<p>Na compra de corretivos, o preço na pedreira é apenas parte do custo. O que define a margem da operação é o <strong>valor do hectare corrigido</strong>, somando produto, frete e horas de máquina.</p>
-				<p>Veja a diferença prática para corrigir 1.000 hectares (base: necessidade de 2,0 t/ha a PRNT 100, em carretas de 35 t):</p>
-				<figure class="calagem-media">
-					<picture>
-						<source srcset="./assets/img/aplicacao-calcario.webp" type="image/webp">
-						<img src="./assets/img/aplicacao-calcario.jpg" alt="Trator aplicando calcário em uma área preparada ao pôr do sol" width="464" height="348" loading="lazy">
-					</picture>
-				</figure>
-			</div>
-			<div class="calagem-data reveal">
-				<div class="table-wrap">
-					<table class="compare">
-						<caption class="sr-only">Comparativo para corrigir 1.000 hectares</caption>
-						<thead>
-							<tr>
-								<th scope="col">Indicador</th>
-								<th scope="col">Calcário PRNT 80</th>
-								<th scope="col" class="is-brand">CalBastos PRNT 110</th>
-								<th scope="col" class="is-gain">Economia real</th>
-							</tr>
-						</thead>
-						<tbody>
-							<tr>
-								<th scope="row">Dose por hectare</th>
-								<td data-label="Calcário PRNT 80">2,50 t/ha</td>
-								<td class="is-brand" data-label="CalBastos PRNT 110">1,82 t/ha</td>
-								<td class="is-gain" data-label="Economia real">−27% de volume</td>
-							</tr>
-							<tr>
-								<th scope="row">Volume total</th>
-								<td data-label="Calcário PRNT 80">2.500 t</td>
-								<td class="is-brand" data-label="CalBastos PRNT 110">1.818 t</td>
-								<td class="is-gain" data-label="Economia real">682 t a menos</td>
-							</tr>
-							<tr>
-								<th scope="row">Viagens de carreta</th>
-								<td data-label="Calcário PRNT 80">72 viagens</td>
-								<td class="is-brand" data-label="CalBastos PRNT 110">52 viagens</td>
-								<td class="is-gain" data-label="Economia real">20 fretes a menos</td>
-							</tr>
-						</tbody>
-					</table>
-				</div>
-				<blockquote class="callout">Menos caminhões na estrada, menos diesel na aplicação e janela de preparo de solo mais curta.</blockquote>
-			</div>
-		</div>
-	</section>
-
-	<section class="section garantia" id="garantia">
-		<div class="container garantia-inner">
-			<figure class="garantia-media reveal">
-				<img src="./assets/img/calcario-po.svg?v=<?=e(VERSION)?>" alt="Calcário em pó moldado no formato do símbolo da CalBastos" width="500" height="525" loading="lazy">
-				<figcaption>Calcário dolomítico</figcaption>
-			</figure>
-			<div class="garantia-text reveal">
-				<p class="label">Garantia de teor</p>
-				<h2>PRNT <?=e($specs["PRNT"])?> em cada lote carregado.</h2>
-				<p>O calcário dolomítico CalBastos passa por controle contínuo de britagem e análise laboratorial para assegurar o teor contratado em cada carga.</p>
-				<div class="table-wrap">
-					<table class="specs">
-						<caption class="sr-only">Parâmetros técnicos e garantia mínima</caption>
-						<thead>
-							<tr><th scope="col">Parâmetro técnico</th><th scope="col">Garantia mínima</th></tr>
-						</thead>
-						<tbody>
-							<?php foreach($specs as $param => $value): if($value === "") continue; ?>
-							<tr><th scope="row"><?=e($param)?></th><td><?=e($value)?></td></tr>
-							<?php endforeach; ?>
-						</tbody>
-					</table>
-				</div>
-				<p class="note">O laudo atualizado é enviado junto com a cotação.</p>
-			</div>
-		</div>
-	</section>
-
-	<section class="section logistica topo-dark" id="logistica">
+	<section class="hero logistica topo-dark" id="logistica">
 		<?php
 		// Mapa de raio logístico, em escala: deslocamentos em km a partir de Taguatinga - TO
 		// (calculados de coordenadas reais; distâncias em linha reta).
@@ -232,6 +118,21 @@ $specs = [
 		$mapPoint = fn($dx, $dy) => [round($mapCx + $dx * $mapScale, 1), round($mapCy - $dy * $mapScale, 1)];
 		?>
 		<div class="container logistica-inner">
+			<div class="logistica-text reveal">
+				<p class="label">Jazida em <?=e($cityLabel)?></p>
+				<h1>Calcário dolomítico <span>perto de quem produz.</span></h1>
+				<p class="lead">Calcário PRNT <?=e($specs["PRNT"])?> para a correção do solo, extraído e carregado em <?=e($cityLabel)?>, a curta distância dos principais polos produtores da região.</p>
+				<div class="hero-actions">
+					<a href="#contato" class="button button-lavoura">Solicitar laudo e cotação</a>
+					<a href="#qualidade" class="button button-ghost-light">Conheça o calcário</a>
+				</div>
+				<p class="regions-title">Regiões com vantagem logística</p>
+				<ul class="regions">
+					<?php foreach($mapRegions as $key => $label): ?>
+					<li data-region="<?=$key?>" tabindex="0"><?=e($label)?></li>
+					<?php endforeach; ?>
+				</ul>
+			</div>
 			<figure class="route-map reveal" aria-labelledby="route-map-caption">
 				<svg viewBox="0 0 720 720" role="img" aria-labelledby="route-map-title">
 					<title id="route-map-title">Mapa do raio logístico a partir de Taguatinga – TO até o Oeste da Bahia, o Sudeste do Tocantins e o Nordeste de Goiás</title>
@@ -313,17 +214,6 @@ $specs = [
 				</svg>
 				<figcaption id="route-map-caption">Distâncias aproximadas, em linha reta, a partir da jazida.</figcaption>
 			</figure>
-			<div class="logistica-text reveal">
-				<p class="label">Logística e escoamento</p>
-				<h2>Taguatinga – TO: distância menor, giro mais rápido.</h2>
-				<p>A localização da jazida em Taguatinga – TO reduz a quilometragem rodada até os principais polos produtores, atacando o maior gargalo financeiro da calagem: o frete.</p>
-				<p class="regions-title">Regiões com vantagem logística</p>
-				<ul class="regions">
-					<?php foreach($mapRegions as $key => $label): ?>
-					<li data-region="<?=$key?>" tabindex="0"><?=e($label)?></li>
-					<?php endforeach; ?>
-				</ul>
-			</div>
 		</div>
 	</section>
 
@@ -336,6 +226,74 @@ $specs = [
 				</picture>
 				<figcaption>Transporte de calcário</figcaption>
 			</figure>
+		</div>
+	</section>
+
+	<section class="section calagem" id="qualidade">
+		<div class="container calagem-inner">
+			<div class="calagem-text reveal">
+				<p class="label">Qualidade CalBastos</p>
+				<h2>Qualidade para a correção do solo.</h2>
+				<p>Na correção do solo, o resultado depende da qualidade do corretivo. O calcário dolomítico CalBastos reúne alto PRNT e é fonte de cálcio e magnésio, direto da nossa jazida em <?=e($cityLabel)?>.</p>
+				<figure class="calagem-media">
+					<picture>
+						<source srcset="./assets/img/aplicacao-calcario.webp" type="image/webp">
+						<img src="./assets/img/aplicacao-calcario.jpg" alt="Trator aplicando calcário em uma área preparada ao pôr do sol" width="464" height="348" loading="lazy">
+					</picture>
+				</figure>
+			</div>
+			<div class="calagem-data">
+				<ul class="features">
+					<li class="feature reveal">
+						<span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 1 1 16 0"/><path d="m12 16 4-5"/><path d="M4 20h16"/></svg></span>
+						<div>
+							<h3>PRNT <?=e($specs["PRNT"])?></h3>
+							<p>Alto poder de neutralização e reatividade, para uma correção eficiente da acidez do solo.</p>
+						</div>
+					</li>
+					<li class="feature reveal">
+						<span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Z"/><path d="M5 19 13 11"/></svg></span>
+						<div>
+							<h3>Calcário dolomítico</h3>
+							<p>Fonte de cálcio e magnésio, nutrientes essenciais para o desenvolvimento das plantas.</p>
+						</div>
+					</li>
+					<li class="feature reveal">
+						<span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4"/><path d="m9.5 14 2 2 3.5-4"/></svg></span>
+						<div>
+							<h3>Laudo disponível</h3>
+							<p>O laudo atualizado do calcário é enviado junto com a cotação, para você conferir os parâmetros técnicos.</p>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section class="section garantia" id="garantia">
+		<div class="container garantia-inner">
+			<figure class="garantia-media reveal">
+				<img src="./assets/img/calcario-po.svg?v=<?=e(VERSION)?>" alt="Calcário em pó moldado no formato do símbolo da CalBastos" width="500" height="525" loading="lazy">
+				<figcaption>Calcário dolomítico</figcaption>
+			</figure>
+			<div class="garantia-text reveal">
+				<p class="label">Garantia de teor</p>
+				<h2>Parâmetros técnicos do calcário.</h2>
+				<p>Os parâmetros do calcário dolomítico CalBastos são informados em laudo, enviado junto com a cotação.</p>
+				<div class="table-wrap">
+					<table class="specs">
+						<caption class="sr-only">Parâmetros técnicos e garantia mínima</caption>
+						<thead>
+							<tr><th scope="col">Parâmetro técnico</th><th scope="col">Garantia mínima</th></tr>
+						</thead>
+						<tbody>
+							<?php foreach($specs as $param => $value): if($value === "") continue; ?>
+							<tr><th scope="row"><?=e($param)?></th><td><?=e($value)?></td></tr>
+							<?php endforeach; ?>
+						</tbody>
+					</table>
+				</div>
+			</div>
 		</div>
 	</section>
 
@@ -370,7 +328,7 @@ $specs = [
 					<span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
 					<div>
 						<h3>Segurança comercial</h3>
-						<p>Rastreabilidade de carga, faturamento transparente e compromisso formal com o teor contratado.</p>
+						<p>Negociação direta com a empresa, condições claras e laudo do produto enviado junto com a cotação.</p>
 					</div>
 				</li>
 			</ul>
@@ -382,7 +340,7 @@ $specs = [
 			<div class="contact-text reveal">
 				<p class="label">Laudo e cotação</p>
 				<h2>Solicite o laudo atualizado e a simulação de frete.</h2>
-				<p>Envie a localização da propriedade e a demanda de volume para receber a cotação do hectare corrigido saindo de <?=e($cityLabel)?>.</p>
+				<p>Envie a localização da propriedade e a demanda de volume para receber a cotação com frete, saindo de <?=e($cityLabel)?>.</p>
 				<ul class="contact-list">
 					<?php if(WHATSAPP): ?>
 					<li>
@@ -473,7 +431,7 @@ $specs = [
 		</div>
 		<nav class="footer-nav" aria-label="Rodapé">
 			<p class="label">Navegação</p>
-			<a href="#calagem">Calagem</a>
+			<a href="#qualidade">Qualidade</a>
 			<a href="#garantia">Garantia de teor</a>
 			<a href="#logistica">Logística</a>
 			<a href="#empresa">A empresa</a>

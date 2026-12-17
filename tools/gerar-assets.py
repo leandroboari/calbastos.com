@@ -8,12 +8,6 @@ OUT = ROOT + "/assets/img/"
 # ---------- Fotos ----------
 wp = Image.open(B + "Wallpaper CalBastos.png").convert("RGB")
 W, H = wp.size
-# lado esquerdo (jazida + lavouras), sem a assinatura
-hero = wp.crop((0, 0, int(W * 0.54), H))
-hero.thumbnail((1400, 1400), Image.LANCZOS)
-hero.save(OUT + "hero-paisagem.jpg", quality=80, optimize=True, progressive=True)
-hero.save(OUT + "hero-paisagem.webp", quality=78)
-
 # imagem de compartilhamento 1200x630 (wallpaper completo com a marca)
 og = wp.copy()
 og = og.resize((1200, int(1200 * H / W)), Image.LANCZOS)
