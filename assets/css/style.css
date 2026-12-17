@@ -655,6 +655,42 @@ th, td { text-align: left; vertical-align: middle; }
 	.js .reveal { opacity: 1; transform: none; transition: none; }
 }
 
+/* ---------- WhatsApp flutuante ---------- */
+.whatsapp-float {
+	position: fixed;
+	right: 24px;
+	bottom: calc(24px + env(safe-area-inset-bottom));
+	z-index: 60;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 60px;
+	height: 60px;
+	border-radius: 50%;
+	background: #25D366;
+	color: var(--branco);
+	box-shadow: 0 12px 28px -8px rgba(0, 0, 0, .4);
+	transition: transform .2s, box-shadow .2s;
+}
+.whatsapp-float svg { width: 32px; height: 32px; fill: currentColor; }
+.whatsapp-float:hover { transform: scale(1.06); box-shadow: 0 16px 32px -8px rgba(0, 0, 0, .45); }
+.whatsapp-float:focus-visible { outline: 3px solid var(--verde-bastos); outline-offset: 3px; }
+.whatsapp-float-label {
+	position: absolute;
+	right: calc(100% + 12px);
+	padding: 8px 14px;
+	border-radius: 8px;
+	background: var(--verde-bastos);
+	font: 600 0.85rem/1 var(--font-body);
+	white-space: nowrap;
+	opacity: 0;
+	transform: translateX(6px);
+	pointer-events: none;
+	transition: opacity .2s, transform .2s;
+}
+.whatsapp-float:hover .whatsapp-float-label,
+.whatsapp-float:focus-visible .whatsapp-float-label { opacity: 1; transform: none; }
+
 /* ---------- Responsivo ---------- */
 @media (max-width: 1080px) {
 	.nav { gap: 24px; }
@@ -708,6 +744,9 @@ th, td { text-align: left; vertical-align: middle; }
 
 @media (max-width: 560px) {
 	body { font-size: 16px; }
+	.whatsapp-float { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); width: 56px; height: 56px; }
+	.whatsapp-float svg { width: 30px; height: 30px; }
+	.whatsapp-float-label { display: none; }
 	.hero-actions .button { flex: 1 1 100%; }
 	.field-row { grid-template-columns: minmax(0, 1fr); }
 	/* Mapa logístico: rótulos maiores em telas estreitas */

@@ -6,7 +6,7 @@
  * O config.inc.php não é versionado (contém credenciais).
  */
 
-define("VERSION", "1.4"); // usado para cache-busting dos assets
+define("VERSION", "1.5"); // usado para cache-busting dos assets
 
 // Google reCAPTCHA v2 invisível (https://www.google.com/recaptcha/admin)
 define("CAPTCHA_SITE_KEY", "");
