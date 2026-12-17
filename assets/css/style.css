@@ -608,7 +608,7 @@ th, td { text-align: left; vertical-align: middle; }
 .grecaptcha-badge { visibility: hidden; }
 
 /* ---------- Footer ---------- */
-.footer { color: rgba(255, 255, 255, .7); padding: clamp(64px, 8vw, 96px) 0 36px; font-size: 0.95rem; }
+.footer { color: rgba(255, 255, 255, .7); padding: clamp(64px, 8vw, 96px) 0 calc(108px + env(safe-area-inset-bottom)); font-size: 0.95rem; } /* espaço para o botão do WhatsApp */
 .footer-inner {
 	display: grid;
 	grid-template-columns: auto minmax(0, 1fr) auto;
@@ -747,6 +747,7 @@ th, td { text-align: left; vertical-align: middle; }
 	.whatsapp-float { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); width: 56px; height: 56px; }
 	.whatsapp-float svg { width: 30px; height: 30px; }
 	.whatsapp-float-label { display: none; }
+	.footer { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 	.hero-actions .button { flex: 1 1 100%; }
 	.field-row { grid-template-columns: minmax(0, 1fr); }
 	/* Mapa logístico: rótulos maiores em telas estreitas */
