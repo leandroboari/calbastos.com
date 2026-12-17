@@ -73,16 +73,16 @@ $specs = [
 <header class="header" id="topo">
 	<div class="container header-inner">
 		<a href="#topo" class="header-logo" aria-label="<?=e(NAME)?> - início">
-			<img src="./assets/img/logo-horizontal-negativa.svg" alt="<?=e(NAME)?> Calcário" width="204" height="40">
+			<img src="./assets/img/logo-horizontal.svg" alt="<?=e(NAME)?> Calcário" width="204" height="40">
 		</a>
 		<nav class="nav" id="nav" aria-label="Navegação principal">
 			<a href="#qualidade">Qualidade</a>
 			<a href="#garantia">Garantia de teor</a>
 			<a href="#empresa">A empresa</a>
-			<a href="#contato" class="button button-lavoura nav-cta">Solicitar cotação</a>
+			<a href="#contato" class="button button-primary nav-cta">Solicitar cotação</a>
 		</nav>
 		<button class="menu-button" type="button" aria-expanded="false" aria-controls="nav">
-			<span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+			<span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
 			<span class="menu-label">Menu</span>
 		</button>
 	</div>
